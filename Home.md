@@ -1,1 +1,1 @@
- Popular sites powered by Bigspring Hugo[Popular sites powered by Bigspring Hugo](https://github.com/themefisher/bigspring-hugo/wiki/Popular-sites-powered-by-Bigspring-Hugo)
+[Popular sites powered by Bigspring Hugo](https://github.com/themefisher/bigspring-hugo/wiki/Popular-sites-powered-by-Bigspring-Hugo)
