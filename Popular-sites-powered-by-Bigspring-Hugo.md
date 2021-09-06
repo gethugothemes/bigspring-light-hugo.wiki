@@ -1,0 +1,16 @@
+- https://atomicreader.com/
+- https://www.basculasmarti.com/
+- https://www.betaclient.ch/
+- https://cliq-inc.com/
+- https://cloudinalconsulting.com/
+- https://devsineurope.com/
+- https://www.mujerestech.com/
+- https://offnote.co/
+- https://dataantgroup.com
+- https://cactus.events/
+- https://www.curatedml.com/
+- https://digiversidade.com/
+- https://www.smartvistos.com.br/
+- https://ion-smp.net/
+- https://legacy-port.com/
+- https://literasibisnis.com/
