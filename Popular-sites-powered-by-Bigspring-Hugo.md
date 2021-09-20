@@ -14,3 +14,13 @@
 - https://ion-smp.net/
 - https://legacy-port.com/
 - https://literasibisnis.com/
+- https://quantmetrics.org/
+- https://innersourcecommons.org/
+- https://www.yser.agency/
+- https://www.centrummotyl.pl/
+- https://amu-oss.github.io/
+- https://www.kstring.com/
+- https://www.nefer.cat/
+- https://langitketujuh.id/
+- https://www.hellocaribou.com/
+- https://www.365-qa.com/
