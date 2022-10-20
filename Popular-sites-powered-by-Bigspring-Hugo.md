@@ -6,7 +6,6 @@
 - https://devsineurope.com/
 - https://www.mujerestech.com/
 - https://offnote.co/
-- https://dataantgroup.com
 - https://cactus.events/
 - https://www.curatedml.com/
 - https://digiversidade.com/
